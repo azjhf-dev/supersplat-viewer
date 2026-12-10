@@ -1,3 +1,5 @@
+> **Fork note (azjhf-dev):** pinned fork of playcanvas/supersplat-viewer for the BTO walkthrough demo (https://ash-bto-splat-demo.surge.sh). The demo embeds the standalone bundle from npm `@playcanvas/supersplat-viewer` 1.44.0; this fork tracks upstream main, no local changes.
+
 # SuperSplat Viewer
 
 [![NPM Version](https://img.shields.io/npm/v/@playcanvas/supersplat-viewer)](https://www.npmjs.com/package/@playcanvas/supersplat-viewer)
